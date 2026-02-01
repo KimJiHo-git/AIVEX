@@ -1,0 +1,89 @@
+2026-01-31 03:55:10 Image blur start
+2026-02-01 03:44:32 Image blur start
+2026-02-01 03:45:39 Image blur start
+2026-02-01 03:46:17 Image blur start
+2026-02-01 03:47:29 Image blur start
+2026-02-01 03:53:01 Image blur start
+2026-02-01 03:53:33 Image blur start
+2026-02-01 12:09:04 Image blur start
+2026-02-01 12:12:43 Image blur start
+2026-02-01 12:13:30 Image blur start
+2026-02-01 12:22:51 Image blur start
+2026-02-01 12:22:52 blur images saved
+2026-02-01 14:53:07 Image blur start
+2026-02-01 14:55:31 Image blur start
+2026-02-01 15:08:18 Image blur start
+2026-02-01 15:08:46 Image blur start
+2026-02-01 15:20:48 Image blur start
+2026-02-01 15:21:15 blur images saved
+2026-02-01 15:22:13 Image blur start
+2026-02-01 15:22:29 stbblur images saved
+2026-02-01 15:25:05 Image blur start
+2026-02-01 15:25:58 Image blur start
+2026-02-01 15:25:59 blur images saved
+2026-02-01 15:57:09 Image blur start
+2026-02-01 16:06:40 Image blur start
+2026-02-01 16:10:47 Image blur start
+2026-02-01 16:18:16 Image blur start
+2026-02-01 16:21:27 Image blur start
+2026-02-01 16:22:45 Image blur start
+2026-02-01 16:22:47 blur images saved
+2026-02-01 16:32:18 Image blur start
+2026-02-01 16:32:21 blur images saved
+2026-02-01 17:15:14 Image blur start
+2026-02-01 17:15:15 blur images saved
+2026-02-01 17:15:50 Image blur start
+2026-02-01 17:15:51 blur images saved
+2026-02-01 17:15:58 Image blur start
+2026-02-01 17:16:01 blur images saved
+2026-02-01 17:21:12 Image blur start
+2026-02-01 17:21:20 blur images saved
+2026-02-01 17:22:01 Image blur start
+2026-02-01 17:22:09 blur images saved
+2026-02-01 17:24:32 Image blur start
+2026-02-01 17:24:34 blur images saved
+2026-02-01 17:24:59 Image blur start
+2026-02-01 17:31:08 Image blur start
+2026-02-01 17:36:35 Image blur start
+2026-02-01 17:36:37 blur images saved
+2026-02-01 17:36:55 Image blur start
+2026-02-01 17:40:07 Image blur start
+2026-02-01 17:40:19 Image blur start
+2026-02-01 17:40:23 blur images saved
+2026-02-01 17:41:44 Image blur start
+2026-02-01 17:41:48 blur images saved
+2026-02-01 17:49:39 Image blur start
+2026-02-01 17:49:43 blur images saved
+2026-02-01 17:51:27 Image blur start
+2026-02-01 17:51:31 blur images saved
+2026-02-01 18:12:40 Image blur start
+2026-02-01 18:12:44 blur images saved
+2026-02-01 18:12:44 Opencv Blur 贸府矫埃 : 4274ms
+2026-02-01 18:13:33 Image blur start
+2026-02-01 18:13:49 blur images saved
+2026-02-01 18:13:49 CImg Blur 贸府矫埃 : 16144ms
+2026-02-01 18:18:19 Image blur start
+2026-02-01 18:18:34 blur images saved
+2026-02-01 18:18:34 CImg Blur 贸府矫埃 : 15285ms
+2026-02-01 18:19:04 Image blur start
+2026-02-01 18:19:14 blur images saved
+2026-02-01 18:19:14 CImg Blur 贸府矫埃 : 10008ms
+2026-02-01 18:19:24 Image blur start
+2026-02-01 18:19:36 blur images saved
+2026-02-01 18:19:36 CImg Blur 贸府矫埃 : 12649ms
+2026-02-01 18:20:00 Image blur start
+2026-02-01 18:20:04 blur images saved
+2026-02-01 18:20:04 Opencv Blur 贸府矫埃 : 4013ms
+2026-02-01 18:20:07 Image blur start
+2026-02-01 18:20:11 blur images saved
+2026-02-01 18:20:11 Opencv Blur 贸府矫埃 : 3973ms
+2026-02-01 18:44:32 Image blur start
+2026-02-01 18:44:32 Processing image: E:\MyProject\AIVEX_TEST\x64\Debug\Image\cat-2068462.jpg
+2026-02-01 18:44:32 Skipping image (not grayscale): E:\MyProject\AIVEX_TEST\x64\Debug\Image\cat-2068462.jpg
+2026-02-01 18:44:32 Processing image: E:\MyProject\AIVEX_TEST\x64\Debug\Image\cat-7745585.jpg
+2026-02-01 18:44:32 Skipping image (not grayscale): E:\MyProject\AIVEX_TEST\x64\Debug\Image\cat-7745585.jpg
+2026-02-01 18:44:32 Processing image: E:\MyProject\AIVEX_TEST\x64\Debug\Image\gray_example1.jpg
+2026-02-01 18:44:34 Processing image: E:\MyProject\AIVEX_TEST\x64\Debug\Image\gray_example3.jpg
+2026-02-01 18:44:35 Processing image: E:\MyProject\AIVEX_TEST\x64\Debug\Image\gray_example2.jpg
+2026-02-01 18:44:36 blur images saved
+2026-02-01 18:44:36 Opencv Blur 贸府矫埃 : 4254ms
